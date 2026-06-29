@@ -1,0 +1,11 @@
+{
+    "discriminator_accuracy": 0.79,
+    "discriminator_precision": 0.704225352112676,
+    "discriminator_recall": 1.0,
+    "discriminator_f1": 0.8264462809917356,
+    "bleu": 0.0013936744815170128,
+    "rouge1": 0.014176885830641247,
+    "rouge2": 0.0,
+    "rougeL": 0.01227040663057246,
+    "training_time_per_epoch_seconds": 0.5976499716440836
+}

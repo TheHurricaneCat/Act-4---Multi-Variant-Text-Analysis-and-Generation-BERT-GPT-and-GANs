@@ -1,0 +1,19 @@
+{
+    "dataset_name": "MonumentalSystems/text-corpus-v1",
+    "dataset_link": "https://huggingface.co/datasets/MonumentalSystems/text-corpus-v1",
+    "total_rows": 5937,
+    "train_rows": 4155,
+    "validation_rows": 891,
+    "test_rows": 891,
+    "label_column": "domain",
+    "labels": [
+        "classics_literature",
+        "general_knowledge",
+        "science_papers",
+        "simple_educational",
+        "stem_textbooks"
+    ],
+    "average_word_count": 79.60636685194542,
+    "minimum_word_count": 30,
+    "maximum_word_count": 200
+}

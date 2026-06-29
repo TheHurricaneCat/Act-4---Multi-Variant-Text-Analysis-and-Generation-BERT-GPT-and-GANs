@@ -1,0 +1,4 @@
+Model Variant,Primary Metric (Precision / Recall / F1),Generative Quality Metric (BLEU / ROUGE / Perplexity),Training Time per Epoch,Key Observations / Constraints
+BERT Variant,Accuracy=0.8361; Precision=0.8317; Recall=0.8361; F1=0.8305,N/A (Classification Task),34.97 seconds,BERT uses bidirectional contextual representation and is best suited for supervised classification.
+GPT Variant,N/A (Generative Task),BLEU=0.0141; ROUGE-1=0.2226; ROUGE-L=0.1546; Perplexity=34.5495,23.47 seconds,GPT uses left-to-right causal language modeling and is best suited for text continuation.
+Text-GAN Variant,Discriminator Accuracy=0.7900; Precision=0.7042; Recall=1.0000; F1=0.8264,BLEU=0.0014; ROUGE-1=0.0142; ROUGE-L=0.0123; Perplexity=N/A,0.60 seconds,Text-GAN uses adversarial training but struggles with discrete text generation compared with GPT.
